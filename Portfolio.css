@@ -1,0 +1,454 @@
+/* ==========================================================================
+   1. Reset & Base Styles
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    background-color: #f8fafc;
+    /* خلفية مريحة للعين مابين السكاشن */
+}
+
+/* ==========================================================================
+   2. Header & Navigation
+   ========================================================================== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #004ba8;
+    color: #fff;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.nav-links a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 15px;
+    padding: 5px 15px;
+    background-color: #004ba8;
+    border-bottom: 2px solid #fff;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+    background-color: #608ded;
+    border-bottom-color: #608ded;
+}
+
+/* ==========================================================================
+   3. About Section (من أنا)
+   ========================================================================== */
+.about-section {
+    border-top: 2px solid #004ba8;
+    padding: 60px 8%;
+    background-color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-section h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #0F172A;
+}
+
+.about-text {
+    text-align: center;
+    border-left: 2px solid #004ba8;
+    border-right: 2px solid #004ba8;
+    border-bottom: 2px solid #004ba8;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 0 0 10px 10px;
+    /* لفة خفيفة من تحت تليق بالديزاين */
+}
+
+.about-section p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #0F172A;
+    margin-bottom: 20px;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.profile-pic:hover {
+    transform: scale(1.1);
+    /* 1.3 كانت واسعة أوي وبتغطي على الكلام، 1.1 أشيك بكتير */
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #004ba8;
+    color: #fff;
+    font-size: 20px;
+    text-decoration: none;
+    border-radius: 20px;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #608ded;
+}
+
+/* ==========================================================================
+   4. Skills Section (المهارات)
+   ========================================================================== */
+.skills-section {
+    border-top: 2px solid #004ba8;
+    padding: 60px 8%;
+    background-color: #fff;
+    min-height: 100vh;
+}
+
+.skills-section h2 {
+    font-size: 40px;
+    margin-bottom: 40px;
+    text-align: center;
+    color: #0F172A;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.skill-card {
+    background-color: #E2E8F0;
+    border: 1px solid #004ba8;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    /* -10px حركة ناعمة واحترافية */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    /* الضل بيكبر مع الـ Hover عشان يدي إحساس العمق */
+}
+
+.skill-card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #0F172A;
+}
+
+.skill-card p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #334155;
+}
+
+.skill-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* ==========================================================================
+   5. Portfolio Section (معرض الأعمال الجديد)
+   ========================================================================== */
+.portfolio-section {
+    border-top: 2px solid #004ba8;
+    padding: 35px 5%;
+    background-color: #fff;
+    min-height: 100vh;
+    border-bottom: 2px solid #004ba8;
+
+}
+
+.portfolio-section h2 {
+    font-size: 40px;
+    margin-bottom: 55px;
+    text-align: center;
+    color: #0F172A;
+}
+
+.portfolio-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background-color: #E2E8F0;
+    border: 1px solid #004ba8;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.project-card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #0F172A;
+}
+
+.project-card p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #334155;
+}
+
+.project-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.contact {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+    height: 80vh;
+    background: red;
+}
+
+.div{
+    margin: 30px;
+    text-align: center;
+    font-size: 25px;
+    padding-top: 20px;
+}
+/* تنسيق عام للفورم عشان تيجي في النص وبشكل منظم */
+form {
+    max-width: 500px;
+    border-top: 2px solid #004ba8;
+    margin: 30px auto;
+    height: 90vh;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    direction: rtl;
+    /* عشان الكلام يبدأ من اليمين للشمال */
+}
+
+/* تنسيق العناوين (الاسم، البريد، الرسالة) */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #2c3e50;
+    font-size: 14px;
+}
+
+/* تنسيق مربعات الإدخال والمستطيل الكبير بتاع الرسالة */
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+    /* عشان الـ padding ميوسعش المربع بره الفورم */
+    transition: all 0.3s ease;
+    /* حركة ناعمة لما تضغط على المربع */
+}
+
+/* تأثير لما تيجي تكتب جوه المربع (Focus) */
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.3);
+    outline: none;
+}
+
+/* تنسيق زرار الإرسال */
+button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* تأثير لما تحرك الماوس فوق الزرار */
+button[type="submit"]:hover {
+    background-color: #2980b9;
+}
+
+/* تنسيقات عامة للـ Footer */
+.footer {
+    background-color: #1a252f; /* لون غامق شيك */
+    color: #ffffff;
+    padding: 40px 0 20px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    direction: rtl; /* عشان الترتيب يبدأ من اليمين للشمال */
+}
+
+/* الحاوية الرئيسية مقسمة لـ 3 أعمدة */
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+/* تنسيق كل عمود لوحده */
+.footer-about, .footer-links, .footer-social {
+    flex: 1;
+    min-width: 250px;
+    margin-bottom: 20px;
+}
+
+/* تنسيق العناوين داخل الفوتر */
+.footer h3 {
+    color: #3498db; /* لون أزرق مميز للعناوين */
+    font-size: 18px;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+/* تنسيق الكلام في قسم "نبذة عن الموقع" */
+.footer-about p {
+    color: #bfc9ca;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+/* تنسيق قائمة اللينكات السريعة */
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 10px;
+}
+
+.footer-links ul li a {
+    color: #bfc9ca;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+/* حركة لما الماوس ييجي على اللينك */
+.footer-links ul li a:hover {
+    color: #3498db;
+    padding-right: 5px; /* تأثير حركة خفيفة لليمين */
+}
+
+/* تنسيق أزرار السوشيال ميديا */
+.social-icons a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 15px;
+    display: inline-block;
+    background-color: #2c3e50;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    background-color: #3498db;
+    transform: translateY(-3px); /* ترفع لفوق سنة لما تقف عليها */
+}
+
+/* الجزء السفلي لحقوق النشر */
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #2c3e50;
+    margin-top: 30px;
+    padding-top: 20px;
+    font-size: 13px;
+    color: #7f8c8d;
+}
+
+/* ==========================================================================
+   6. Media Queries (التجاوب مع الشاشات المختلفة)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 20px 5%;
+    }
+
+    .nav-links {
+        margin-top: 15px;
+        display: flex;
+        gap: 10px;
+        /* بيعمل مسافة ثابتة بين اللينكات على الموبايل */
+    }
+
+    .nav-links a {
+        margin-left: 0;
+        font-size: 16px;
+        padding: 5px 10px;
+    }
+
+    .about-section,
+    .skills-section,
+    .portfolio-section {
+        padding: 40px 5%;
+    }
+
+    .about-section h2,
+    .skills-section h2,
+    .portfolio-section h2 {
+        font-size: 30px;
+        margin-bottom: 25px;
+    }
+
+    .about-section p {
+        font-size: 16px;
+    }
+}
